@@ -1,0 +1,8 @@
+data/
+ERA5/
+.idea/
+results/
+buoy/
+Regions/
+ModelOutputs/
+.flake8
